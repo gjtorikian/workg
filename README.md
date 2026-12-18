@@ -1,5 +1,7 @@
 # workg
 
+> **This repository moved.** The code is now in the `workg` directory of [gjtorikian/workgraph](https://github.com/gjtorikian/workgraph). This repository is an archive. It gets no more changes.
+
 **[New machine setup](docs/setup.md)** · **[Daily guide](docs/daily-use.md)** · Read either offline with `workg guide setup` or `workg guide`. Start with `workg status` or the **Workgraph · Status** palette action.
 
 Manage work from a terminal or the Workgraph palette in Rex. Go 1.26 builds one standalone binary. The API client is in `client`. The Lua integration is embedded and checksum-pinned. The server owns execution and keeps running when a terminal closes.
